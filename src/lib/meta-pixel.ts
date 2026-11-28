@@ -114,32 +114,3 @@ export function startMetaPixel(): () => void {
     unsubscribe();
   };
 }
-
-/** Fires InitiateCheckout on CTA click only when advertising consent is active. */
-export async function trackInitiateCheckout(): Promise<boolean> {
-  if (typeof window === "undefined") return false;
-  const permitted = await canTrack("advertising");
-  if (!permitted) return false;
-
-  const state = getDocumentState();
-  const pixel = loadPixel();
-
-  if (state.consent !== "granted") {
-    pixel("consent", "grant");
-    state.consent = "granted";
-  }
-
-  if (!state.initialized) {
-    pixel("set", "autoConfig", false, PIXEL_ID);
-    pixel("init", PIXEL_ID, {}, { agent: "lovable" });
-    state.initialized = true;
-  }
-
-  pixel(
-    "track",
-    "InitiateCheckout",
-    { value: 19.9, currency: "BRL" },
-    { eventID: crypto.randomUUID() },
-  );
-  return true;
-}

@@ -1,9 +1,9 @@
 import { render, screen, fireEvent } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
-import { CHECKOUT_URL } from "@/components/sales-page/sales-data";
-import { SalesTopSections } from "@/components/sales-page/SalesTopSections";
-import { SalesOfferSections, StickyCheckoutBar } from "@/components/sales-page/SalesOfferSections";
-import { createRef } from "react";
+import { CHECKOUT_URL, INCLUDED_ITEMS } from "@/components/landing/landing-data";
+import { HeroSection } from "@/components/landing/HeroSection";
+import { OfferAndDelivery } from "@/components/landing/OfferAndDelivery";
+import { BonusesSection } from "@/components/landing/BonusesSection";
 
 vi.mock("@tanstack/react-router", async () => {
   const actual = await vi.importActual<typeof import("@tanstack/react-router")>("@tanstack/react-router");
@@ -17,57 +17,41 @@ vi.mock("@tanstack/react-router", async () => {
   };
 });
 
-describe("Farol Turbo Pro mobile-first sales page rules", () => {
-  it("applies every user override and keeps all CTAs pointing to the Cakto checkout", () => {
-    const heroRef = createRef<HTMLElement>();
+describe("Landing page conversion rules", () => {
+  it("renders a default hero headline without interaction, supports Inventário/Domínio/Descoberta switching, and links primary CTA to #product-preview", () => {
+    render(<HeroSection />);
+
+    const heading = screen.getByRole("heading", { level: 1 });
+    expect(heading.textContent).toContain("Domine a restauração de faróis");
+
+    fireEvent.click(screen.getByRole("tab", { name: "Inventário" }));
+    expect(heading.textContent).toContain("22 videoaulas, ebook e 5 bônus práticos");
+
+    fireEvent.click(screen.getByRole("tab", { name: "Descoberta" }));
+    expect(heading.textContent).toContain("Descubra o passo a passo técnico");
+
+    const primaryCta = screen.getByRole("link", { name: /ver por dentro do material/i });
+    expect(primaryCta.getAttribute("href")).toBe("#product-preview");
+    expect(primaryCta.getAttribute("href")).not.toBe(CHECKOUT_URL);
+  });
+
+  it("keeps the official checkout link only inside #oferta and lists all 5 bonuses plus R$ 19,90 and Google Drive delivery", () => {
     const { container } = render(
       <>
-        <SalesTopSections heroRef={heroRef} />
-        <SalesOfferSections />
-        <StickyCheckoutBar visible />
+        <HeroSection />
+        <BonusesSection />
+        <OfferAndDelivery />
       </>,
     );
 
-    // Bloco 1: mockup + optional placeholder, no mandatory before/after text
-    expect(screen.getByAltText("Mockup do produto Farol Turbo Pro")).toBeTruthy();
-    expect(container.textContent).not.toMatch(/foto antes e depois real do farol/i);
-
-    // Bloco 6, passo 4 override
-    expect(screen.getByText(/os materiais ensinam como finalizar com a proteção UV/i)).toBeTruthy();
-
-    // Bloco 7, Card 2 override
-    expect(
-      screen.getByText("Guia Completo Farol Turbo Pro: Restaurador de Faróis do Zero"),
-    ).toBeTruthy();
-
-    // Bloco 9 removed completely
-    expect(screen.queryByText(/Veja como são as aulas por dentro/i)).toBeNull();
-    expect(screen.queryByText(/INSERIR PROVA REAL/i)).toBeNull();
-
-    // Bloco 13: single line authority, no heading or photo
-    expect(
-      screen.getByText(
-        "Farol Turbo Pro: conteúdo prático, organizado em etapas, para quem está começando.",
-      ),
-    ).toBeTruthy();
-    expect(screen.queryByText(/Quem está por trás/i)).toBeNull();
-
-    // Bloco 14: FAQ question 3 with contact email
-    expect(
-      screen.getByText(
-        "Por e-mail, logo após a confirmação do pagamento. Se tiver qualquer dúvida com o acesso, escreva para deazevedowork@gmail.com.",
-      ),
-    ).toBeTruthy();
-
-    // Price R$ 19,90, 4x de R$ 5,63, strikethrough R$ 197, all 4 CTAs -> CHECKOUT_URL
-    expect(screen.getByText("R$ 197")).toBeTruthy();
-    expect(screen.getByText("R$ 19,90")).toBeTruthy();
-    expect(screen.getByText("ou 4x de R$ 5,63")).toBeTruthy();
     const checkoutLinks = Array.from(container.querySelectorAll(`a[href="${CHECKOUT_URL}"]`));
-    expect(checkoutLinks).toHaveLength(4);
+    expect(checkoutLinks).toHaveLength(1);
+    expect(checkoutLinks[0]?.closest("#oferta")).not.toBeNull();
 
-    // Clicking a CTA does not throw and keeps native details FAQ usable
-    fireEvent.click(checkoutLinks[0]!);
-    expect(container.querySelectorAll("details")).toHaveLength(7);
+    for (const item of INCLUDED_ITEMS) {
+      expect(screen.getByText(item)).toBeTruthy();
+    }
+    expect(screen.getAllByText(/R\$ 19,90/).length).toBeGreaterThanOrEqual(1);
+    expect(screen.getByText(/Importante: produto 100% digital/i)).toBeTruthy();
   });
 });

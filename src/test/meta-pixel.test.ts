@@ -140,21 +140,4 @@ describe("requested Meta Pixel", () => {
 
     stop();
   });
-
-  it("fires InitiateCheckout only when advertising consent is granted", async () => {
-    const { saveChoices } = await import("@/lib/consent");
-    const { trackInitiateCheckout } = await import("@/lib/meta-pixel");
-
-    // Blocked in Canada before consent.
-    expect(await trackInitiateCheckout()).toBe(false);
-    expect(window.fbq).toBeUndefined();
-
-    // Allowed after advertising acceptance.
-    saveChoices({ advertising: "granted" });
-    expect(await trackInitiateCheckout()).toBe(true);
-    const icCall = window.fbq?.queue.find(
-      (args) => args[0] === "track" && args[1] === "InitiateCheckout",
-    );
-    expect(icCall?.[2]).toEqual({ value: 19.9, currency: "BRL" });
-  });
 });
