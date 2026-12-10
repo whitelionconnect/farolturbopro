@@ -261,7 +261,7 @@ function Index() {
               <span className="text-primary">oportunidade de renda!</span>
             </h1>
 
-            <p className="mt-5 text-muted-foreground sm:text-lg">
+            <p className="mt-5 text-center text-muted-foreground sm:text-lg">
               Aprenda a avaliar a lente e siga a sequência de lixamento,
               polimento e proteção UV. Depois, calcule o custo de cada serviço
               e saiba como apresentar seu trabalho a potenciais clientes,
