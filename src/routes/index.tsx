@@ -341,58 +341,80 @@ function Index() {
       </section>
 
       {/* OPORTUNIDADE */}
-      <section className="py-16 sm:py-24">
-        <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 lg:grid-cols-2">
-          <img
-            src={pro}
-            alt="Profissional lixando um farol automotivo"
-            className="w-full rounded-2xl border border-border object-cover shadow-soft"
-          />
+      <section className="bg-secondary/50 py-16 sm:py-24">
+        <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 lg:grid-cols-[0.9fr_1.1fr] lg:gap-14">
+          <div className="order-2 lg:order-1">
+            <img
+              src={pro}
+              alt="Profissional lixando um farol automotivo"
+              className="w-full rounded-2xl border border-border object-cover shadow-soft"
+            />
+          </div>
 
-          <div>
+          <div className="order-1 lg:order-2">
             <span className="eyebrow">Farol Turbo Pro</span>
 
-            <h2 className="mt-4 text-2xl font-extrabold leading-tight sm:text-4xl">
-              Farol Turbo Pro: o processo inteiro, em ordem
+            <h2 className="mt-3 text-2xl font-extrabold leading-tight sm:text-4xl">
+              O processo inteiro, em ordem
             </h2>
 
-            <p className="mt-5 text-muted-foreground">
-              É só acessar a plataforma, seguir as aulas na sequência e usar o
-              checklist de 12 etapas enquanto você trabalha.
+            <p className="mt-4 max-w-xl text-muted-foreground">
+              Acesse a plataforma, siga as aulas na sequência e consulte o
+              <span className="font-semibold text-foreground"> checklist de 12 etapas</span>
+              {" "}enquanto você trabalha.
             </p>
 
-            <ol className="mt-6 space-y-4">
-              <li>
-                <p className="font-semibold">1. Avaliar o farol</p>
-                <p className="mt-1 text-muted-foreground">
-                  Entender o que dá para recuperar antes de começar.
-                </p>
-              </li>
-              <li>
-                <p className="font-semibold">2. Lixar</p>
-                <p className="mt-1 text-muted-foreground">
-                  A sequência certa, sem pular etapa.
-                </p>
-              </li>
-              <li>
-                <p className="font-semibold">3. Polir e vaporizar</p>
-                <p className="mt-1 text-muted-foreground">
-                  Devolver a transparência da lente.
-                </p>
-              </li>
-              <li>
-                <p className="font-semibold">4. Proteger contra UV</p>
-                <p className="mt-1 text-muted-foreground">
-                  Para o resultado durar mais.
-                </p>
-              </li>
-              <li>
-                <p className="font-semibold">5. Calcular, precificar e divulgar</p>
-                <p className="mt-1 text-muted-foreground">
-                  Planilha de custo por serviço e materiais de prospecção.
-                </p>
-              </li>
-            </ol>
+            <div className="mt-7 grid gap-3 sm:grid-cols-2">
+              <div className="flex gap-3 rounded-xl border border-border bg-card p-4 shadow-sm">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
+                  <Search className="h-5 w-5" />
+                </span>
+                <div>
+                  <p className="font-bold">01. Avaliar o farol</p>
+                  <p className="mt-1 text-sm text-muted-foreground">Entenda o que pode ser recuperado antes de começar.</p>
+                </div>
+              </div>
+
+              <div className="flex gap-3 rounded-xl border border-border bg-card p-4 shadow-sm">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
+                  <Wrench className="h-5 w-5" />
+                </span>
+                <div>
+                  <p className="font-bold">02. Lixar</p>
+                  <p className="mt-1 text-sm text-muted-foreground">Siga a sequência correta, sem pular etapas.</p>
+                </div>
+              </div>
+
+              <div className="flex gap-3 rounded-xl border border-border bg-card p-4 shadow-sm">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
+                  <Sparkles className="h-5 w-5" />
+                </span>
+                <div>
+                  <p className="font-bold">03. Polir e vaporizar</p>
+                  <p className="mt-1 text-sm text-muted-foreground">Recupere a transparência da lente.</p>
+                </div>
+              </div>
+
+              <div className="flex gap-3 rounded-xl border border-border bg-card p-4 shadow-sm">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
+                  <ShieldCheck className="h-5 w-5" />
+                </span>
+                <div>
+                  <p className="font-bold">04. Proteger contra UV</p>
+                  <p className="mt-1 text-sm text-muted-foreground">Ajude o resultado a durar mais.</p>
+                </div>
+              </div>
+
+              <div className="flex gap-3 rounded-xl border border-primary/30 bg-card p-4 shadow-sm sm:col-span-2">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
+                  <BadgeDollarSign className="h-5 w-5" />
+                </span>
+                <div>
+                  <p className="font-bold">05. Calcular, precificar e divulgar</p>
+                  <p className="mt-1 text-sm text-muted-foreground">Use a planilha de custo por serviço e os materiais de prospecção.</p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
