@@ -688,7 +688,7 @@ function Index() {
 
 
             <Cta href={CHECKOUT_URL} className="mt-6 w-full">
-              QUERO MEU ACESSO COMPLETO
+              QUERO MEU ACESSO
             </Cta>
 
             <div className="mt-5 flex items-start gap-3 rounded-xl border border-primary/40 bg-primary/5 p-4 text-left">
