@@ -614,12 +614,11 @@ function Index() {
         <div className="mx-auto max-w-4xl px-4">
           <div className="mx-auto mt-12 max-w-3xl rounded-2xl border border-primary/50 bg-card p-7 shadow-glow sm:p-9">
             <div className="text-center">
-              <span className="eyebrow">FAROL TURBO PRO | ACESSO COMPLETO</span>
               <h3 className="mt-3 text-2xl font-extrabold uppercase sm:text-3xl">
                 Treinamento completo + materiais
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                Com seu primeiro serviço, você já pode faturar até <strong>5x o valor investido</strong> neste treinamento!
+                Com seu primeiro serviço, você já pode faturar até <strong className="text-success">5x o valor investido</strong> neste treinamento!
               </p>
             </div>
             <img
