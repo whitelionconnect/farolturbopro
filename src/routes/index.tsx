@@ -655,7 +655,14 @@ function Index() {
                     <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-success/15 text-success">
                       <Check className="h-3.5 w-3.5" />
                     </span>
-                    <span>{item}</span>
+                    <span>
+                      {item.startsWith("BÔNUS ") ? (
+                        <>
+                          <strong className="text-yellow-500">{item.split(" — ")[0]}</strong>
+                          {" — " + item.split(" — ").slice(1).join(" — ")}
+                        </>
+                      ) : item}
+                    </span>
                   </li>
                 ))}
               </ul>
