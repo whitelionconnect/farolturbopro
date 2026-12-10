@@ -81,9 +81,9 @@ function Cta({
     <a
       href={href}
       {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-      className={`btn-cta px-7 py-4 text-base ${className}`}
+      className={`btn-cta px-7 py-4 text-base ${className}`} style={className.includes("first-fold-compact") ? { padding: "0.65rem 1.1rem", fontSize: "0.875rem" } : undefined}
     >
-      {children} <ArrowRight className="h-5 w-5" />
+      {children} <ArrowRight className={className.includes("first-fold-compact") ? "h-4 w-4" : "h-5 w-5"} />
     </a>
   );
 }
@@ -279,7 +279,7 @@ function Index() {
 
             </div>
 
-            <ul className="mt-6 space-y-3 text-[15px]">
+            <ul className="mt-6 space-y-3 text-sm">
               {[
                 "Aprenda as etapas de restauração.",
                 "Conheça os materiais necessários.",
@@ -295,7 +295,7 @@ function Index() {
             </ul>
 
             <div className="mt-4 flex flex-col items-start gap-3">
-              <Cta href="#product-preview" className="w-full px-6 py-3.5 text-[15px] sm:w-auto" />
+              <Cta href="#product-preview" className="first-fold-compact w-full sm:w-auto" />
               <div className="flex w-full flex-wrap items-center justify-center gap-x-5 gap-y-2 text-center text-sm font-medium text-muted-foreground">
                 <span className="inline-flex items-center gap-2">🛡️ 7 dias de garantia</span>
                 <span className="inline-flex items-center gap-2">⚡ Acesso imediato</span>
