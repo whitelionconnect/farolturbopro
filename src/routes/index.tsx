@@ -602,6 +602,9 @@ function Index() {
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                 33 mensagens prontas para vender todos os dias.
               </p>
+              <p className="mt-3 text-sm font-extrabold uppercase tracking-wide text-success">
+                GRÁTIS HOJE
+              </p>
             </div>
             <div className="overflow-hidden rounded-2xl border border-border bg-card p-5 shadow-sm sm:p-6">
               <img
@@ -612,6 +615,9 @@ function Index() {
               <h3 className="mt-5 text-xl font-bold">Kit Primeiros 10 Clientes</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                 Um roteiro de ações para buscar os primeiros atendimentos.
+              </p>
+              <p className="mt-3 text-sm font-extrabold uppercase tracking-wide text-success">
+                GRÁTIS HOJE
               </p>
             </div>
           </div>
