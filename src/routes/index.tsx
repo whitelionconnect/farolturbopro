@@ -253,9 +253,9 @@ function Index() {
 
       {/* HERO */}
       <section className="relative overflow-hidden">
-        <div className="mx-auto max-w-5xl px-4 py-14 lg:py-20">
+        <div className="mx-auto max-w-5xl px-4 py-6 sm:py-14 lg:py-20">
           <div className="animate-rise">
-            <h1 className="mt-5 text-3xl font-extrabold uppercase leading-[1.1] sm:text-5xl">
+            <h1 className="mt-0 text-center text-2xl font-extrabold uppercase leading-[1.1] sm:mt-5 sm:text-left sm:text-5xl">
               Domine a restauração de faróis e transforme essa habilidade em
               uma{" "}
               <span className="text-primary">oportunidade de renda!</span>
@@ -268,7 +268,7 @@ function Index() {
               mesmo começando do zero.
             </p>
 
-            <div className="relative mt-7 animate-rise [animation-delay:150ms]">
+            <div className="relative mx-auto mt-5 w-full max-w-[340px] animate-rise [animation-delay:150ms] sm:mt-7 sm:max-w-none">
               <div className="overflow-hidden rounded-2xl border border-border shadow-soft">
                 <img
                   src="/hero-antes-depois.png"
