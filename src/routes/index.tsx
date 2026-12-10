@@ -273,7 +273,7 @@ function Index() {
                 <img
                   src="/hero-antes-depois.png"
                   alt="Comparação de farol amarelado e farol restaurado"
-                  className="aspect-[4/3] w-full object-cover"
+                  className="block h-auto w-full object-contain"
                 />
               </div>
 
