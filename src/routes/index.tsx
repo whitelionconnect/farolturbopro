@@ -627,6 +627,17 @@ function Index() {
               alt="Farol Turbo Pro — Restauração que Lucra"
               className="mt-7 h-auto w-full rounded-xl object-contain"
             />
+            <div className="mt-7 text-center">
+              <p className="text-sm text-muted-foreground">
+                Valor total: <s>R$ 197</s>
+              </p>
+              <p className="mt-1 font-display text-5xl font-extrabold text-primary">
+                R$ 19,90
+              </p>
+              <p className="mt-2 text-sm text-muted-foreground">
+                ou 4x de R$ 5,63
+              </p>
+            </div>
 
             <div className="mt-8">
               <p className="text-center font-bold">Você recebe:</p>
@@ -650,15 +661,7 @@ function Index() {
               </ul>
             </div>
 
-            <div className="mt-8 border-t border-border pt-6 text-center">
-              <p className="text-sm text-muted-foreground">Pagamento único</p>
-              <p className="font-display text-5xl font-extrabold text-primary">
-                R$ 19,90
-              </p>
-              <p className="mt-2 text-sm text-muted-foreground">
-                Acesso digital ao treinamento e a todos os materiais
-              </p>
-            </div>
+
 
             <Cta href={CHECKOUT_URL} className="mt-6 w-full">
               QUERO MEU ACESSO COMPLETO
