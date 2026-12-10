@@ -578,10 +578,10 @@ function Index() {
                 description: "Organize contatos e acompanhe cada oportunidade.",
               },
               {
-                icon: ShieldCheck,
-                label: "Acesso",
-                title: "Vitalício",
-                description: "Estude no seu ritmo, pelo celular ou computador.",
+                icon: Megaphone,
+                label: "Vendas",
+                title: "WhatsApp que Vende",
+                description: "33 mensagens prontas para ter clientes todos os dias.",
               },
             ].map(({ icon: I, label, title, description }) => (
               <div
