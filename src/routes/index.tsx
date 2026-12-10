@@ -202,44 +202,6 @@ function Index() {
     },
   ];
 
-  const learn = [
-    {
-      icon: Search,
-      t: "Diagnóstico da lente",
-      d: "Identifique oxidação, amarelamento, riscos, umidade interna e situações em que a restauração não é indicada.",
-    },
-    {
-      icon: Wrench,
-      t: "Lixamento e polimento",
-      d: "Conheça a sequência de granulações, os movimentos de trabalho e os cuidados para alcançar um acabamento adequado.",
-    },
-    {
-      icon: ShieldCheck,
-      t: "Proteção UV",
-      d: "Aprenda sobre a aplicação da proteção final, compatibilidade dos produtos e respeito ao tempo de cura.",
-    },
-    {
-      icon: Package,
-      t: "Materiais e kit inicial",
-      d: "Conheça os materiais e ferramentas necessários para planejar seu início.",
-    },
-    {
-      icon: TriangleAlert,
-      t: "Erros e correções",
-      d: "Entenda como identificar marcas, manchas, acabamento fosco e possíveis causas de falhas.",
-    },
-    {
-      icon: PenTool,
-      t: "Precificação",
-      d: "Aprenda a considerar materiais, tempo de trabalho e margem para calcular o preço do serviço.",
-    },
-    {
-      icon: Megaphone,
-      t: "Divulgação e primeiros clientes",
-      d: "Descubra como apresentar seu trabalho e conquistar os primeiros clientes, mesmo começando do zero.",
-    },
-  ];
-
   return (
     <div className="min-h-screen bg-background text-foreground">
       {/* HEADER */}
@@ -575,35 +537,71 @@ function Index() {
         </div>
       </section>
 
-      {/* O QUE VAI APRENDER */}
-      <section className="py-16 sm:py-24">
+      {/* CONTEÚDO DO TREINAMENTO */}
+      <section className="py-12 sm:py-16">
         <div className="mx-auto max-w-6xl px-4">
           <SectionTitle
-            eyebrow="Conteúdo do guia"
-            title="Um guia completo para entender a restauração de faróis."
+            eyebrow="O conteúdo do treinamento por dentro"
+            title="Tudo organizado para você aprender e aplicar."
           />
 
-          <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {learn.map(({ icon: I, t, d }, i) => (
+          <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {[
+              {
+                icon: BookOpen,
+                label: "Aulas",
+                title: "22 videoaulas",
+                description: "O passo a passo da restauração, do diagnóstico à proteção final.",
+              },
+              {
+                icon: FolderDown,
+                label: "Consulta",
+                title: "Ebook Farol Turbo Pro",
+                description: "Para revisar o processo e consultar quando precisar.",
+              },
+              {
+                icon: Check,
+                label: "Na bancada",
+                title: "Checklist de 12 etapas",
+                description: "Para não esquecer nada durante o serviço.",
+              },
+              {
+                icon: BadgeDollarSign,
+                label: "Dinheiro",
+                title: "Planilha de custo por serviço",
+                description: "Calcule o que cada restauração custa antes de cobrar.",
+              },
+              {
+                icon: Search,
+                label: "Clientes",
+                title: "Planilha de prospecção",
+                description: "Organize contatos e acompanhe cada oportunidade.",
+              },
+              {
+                icon: ShieldCheck,
+                label: "Acesso",
+                title: "Vitalício",
+                description: "Estude no seu ritmo, pelo celular ou computador.",
+              },
+            ].map(({ icon: I, label, title, description }) => (
               <div
-                key={t}
-                className="rounded-xl border border-border bg-card p-6 transition-colors hover:border-primary/40"
+                key={title}
+                className="rounded-xl border border-border bg-card p-4 transition-colors hover:border-primary/40 sm:p-5"
               >
-                <div className="flex items-center justify-between">
-                  <span className="grid h-11 w-11 place-items-center rounded-lg bg-primary/10 text-primary">
-                    <I className="h-5 w-5" />
+                <div className="flex items-center gap-3">
+                  <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-primary/10 text-primary">
+                    <I className="h-4 w-4" />
                   </span>
-
-                  <span className="font-display text-sm font-bold text-muted-foreground">
-                    {String(i + 1).padStart(2, "0")}
+                  <span className="text-xs font-bold uppercase tracking-wider text-primary">
+                    {label}
                   </span>
                 </div>
-
-                <h3 className="mt-4 font-bold uppercase">{t}</h3>
-                <p className="mt-2 text-sm text-muted-foreground">{d}</p>
+                <h3 className="mt-3 font-bold">{title}</h3>
+                <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
+                  {description}
+                </p>
               </div>
             ))}
-
           </div>
         </div>
       </section>
