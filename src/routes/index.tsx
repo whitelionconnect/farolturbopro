@@ -691,17 +691,19 @@ function Index() {
               QUERO MEU ACESSO
             </Cta>
 
-            <div className="mt-5 flex items-start gap-3 rounded-xl border border-primary/40 bg-primary/5 p-4 text-left">
-              <ShieldCheck className="mt-0.5 h-6 w-6 shrink-0 text-primary" />
-              <div>
-                <p className="text-sm font-extrabold uppercase">
-                  7 dias de garantia
-                </p>
-                <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
-                  Acesse o conteúdo com tranquilidade e avalie o material dentro
-                  do prazo de garantia.
-                </p>
-              </div>
+            <div className="mt-4 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs font-semibold text-muted-foreground">
+              <span className="inline-flex items-center gap-1.5">
+                <ShieldCheck className="h-4 w-4 text-primary" />
+                7 dias de garantia
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <Lock className="h-4 w-4 text-primary" />
+                Pagamento seguro
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <Zap className="h-4 w-4 text-primary" />
+                Acesso imediato
+              </span>
             </div>
           </div>
         </div>
