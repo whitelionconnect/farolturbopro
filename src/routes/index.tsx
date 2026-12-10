@@ -629,7 +629,7 @@ function Index() {
             />
             <div className="mt-7 text-center">
               <p className="text-sm text-muted-foreground">
-                Valor total: <s>R$ 197</s>
+                Valor total: <s className="text-red-500">R$ 197</s>
               </p>
               <p className="mt-1 font-display text-5xl font-extrabold text-primary">
                 R$ 19,90
