@@ -343,14 +343,6 @@ function Index() {
       {/* OPORTUNIDADE */}
       <section className="bg-secondary/50 py-16 sm:py-24">
         <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 lg:grid-cols-[0.9fr_1.1fr] lg:gap-14">
-          <div className="order-2 lg:order-1">
-            <img
-              src={pro}
-              alt="Profissional lixando um farol automotivo"
-              className="w-full rounded-2xl border border-border object-cover shadow-soft"
-            />
-          </div>
-
           <div className="order-1 lg:order-2">
             <span className="eyebrow">O treinamento</span>
 
