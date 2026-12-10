@@ -24,6 +24,7 @@ import {
   Sparkles,
   TriangleAlert,
   Wrench,
+  Zap,
 } from "lucide-react";
 
 import hero from "@/assets/hero.jpg";
