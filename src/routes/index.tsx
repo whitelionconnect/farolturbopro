@@ -350,32 +350,49 @@ function Index() {
           />
 
           <div>
-            <span className="eyebrow">A oportunidade</span>
+            <span className="eyebrow">Farol Turbo Pro</span>
 
-            <h2 className="mt-4 text-2xl font-extrabold uppercase leading-tight sm:text-4xl">
-              Uma habilidade prática pode se transformar em uma nova
-              oportunidade.
+            <h2 className="mt-4 text-2xl font-extrabold leading-tight sm:text-4xl">
+              Farol Turbo Pro: o processo inteiro, em ordem
             </h2>
 
-            <div className="mt-5 space-y-4 text-muted-foreground">
-              <p>
-                Veículos com faróis amarelados e deteriorados fazem parte da
-                realidade de muitas cidades. Quando a condição da lente permite
-                recuperação, a restauração pode ser uma alternativa à
-                substituição.
-              </p>
+            <p className="mt-5 text-muted-foreground">
+              É só acessar a plataforma, seguir as aulas na sequência e usar o
+              checklist de 12 etapas enquanto você trabalha.
+            </p>
 
-              <p>
-                É um serviço que pode ser estudado por iniciantes e incorporado
-                por profissionais que já trabalham com estética automotiva.
-              </p>
-            </div>
-
-            <blockquote className="mt-6 rounded-xl border-l-4 border-primary bg-card p-5 font-medium">
-              Você não precisa começar com uma oficina completa. Precisa
-              começar entendendo o processo, os materiais e os cuidados
-              necessários.
-            </blockquote>
+            <ol className="mt-6 space-y-4">
+              <li>
+                <p className="font-semibold">1. Avaliar o farol</p>
+                <p className="mt-1 text-muted-foreground">
+                  Entender o que dá para recuperar antes de começar.
+                </p>
+              </li>
+              <li>
+                <p className="font-semibold">2. Lixar</p>
+                <p className="mt-1 text-muted-foreground">
+                  A sequência certa, sem pular etapa.
+                </p>
+              </li>
+              <li>
+                <p className="font-semibold">3. Polir e vaporizar</p>
+                <p className="mt-1 text-muted-foreground">
+                  Devolver a transparência da lente.
+                </p>
+              </li>
+              <li>
+                <p className="font-semibold">4. Proteger contra UV</p>
+                <p className="mt-1 text-muted-foreground">
+                  Para o resultado durar mais.
+                </p>
+              </li>
+              <li>
+                <p className="font-semibold">5. Calcular, precificar e divulgar</p>
+                <p className="mt-1 text-muted-foreground">
+                  Planilha de custo por serviço e materiais de prospecção.
+                </p>
+              </li>
+            </ol>
           </div>
         </div>
       </section>
