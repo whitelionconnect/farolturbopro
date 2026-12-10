@@ -498,45 +498,6 @@ function Index() {
         </div>
       </section>
 
-      {/* MÉTODO */}
-      <section className="border-y border-border bg-secondary py-16 sm:py-24">
-        <div className="mx-auto max-w-6xl px-4">
-          <SectionTitle
-            eyebrow="O método"
-            title="Do primeiro diagnóstico à possibilidade de oferecer seu primeiro serviço."
-          />
-
-          <div className="relative mt-12 grid gap-6 md:grid-cols-3">
-            <div className="absolute left-[16%] right-[16%] top-[5.5rem] hidden h-px bg-gradient-to-r from-primary/0 via-primary to-primary/0 md:block" />
-
-            {steps.map((s) => (
-              <div
-                key={s.n}
-                className="relative overflow-hidden rounded-2xl border border-border bg-card"
-              >
-                <img
-                  src={s.img}
-                  alt={s.t}
-                  className="h-44 w-full object-cover opacity-80"
-                />
-
-                <div className="p-6">
-                  <span className="font-display text-sm font-extrabold tracking-widest text-primary">
-                    ETAPA {s.n}
-                  </span>
-
-                  <h3 className="mt-1 text-2xl font-extrabold uppercase">
-                    {s.t}
-                  </h3>
-
-                  <p className="mt-3 text-sm text-muted-foreground">{s.d}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* CONTEÚDO DO TREINAMENTO */}
       <section className="py-12 sm:py-16">
         <div className="mx-auto max-w-6xl px-4">
