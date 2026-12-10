@@ -513,42 +513,57 @@ function Index() {
                 label: "Aulas",
                 title: "22 videoaulas",
                 description: "O passo a passo da restauração, do diagnóstico à proteção final.",
+                image: "/images/Aulas — 22 videoaulas.jpeg",
               },
               {
                 icon: FolderDown,
                 label: "Consulta",
                 title: "Ebook Farol Turbo Pro",
                 description: "Para revisar o processo e consultar quando precisar.",
+                image: "/images/Consulta — Ebook Farol Turbo Pro.jpeg",
               },
               {
                 icon: Check,
                 label: "Na bancada",
                 title: "Checklist de 12 etapas",
                 description: "Para não esquecer nada durante o serviço.",
+                image: "/images/Na bancada — Checklist de 12 etapas.jpeg",
               },
               {
                 icon: BadgeDollarSign,
                 label: "Dinheiro",
                 title: "Planilha de custo por serviço",
                 description: "Calcule o que cada restauração custa antes de cobrar.",
+                image: "/images/Dinheiro — Planilha de custo por serviço.jpeg",
               },
               {
                 icon: Search,
                 label: "Clientes",
                 title: "Planilha de prospecção",
                 description: "Organize contatos e acompanhe cada oportunidade.",
+                image: "/images/Clientes — Planilha de prospecção.jpeg",
               },
               {
                 icon: ShieldCheck,
                 label: "Acesso",
                 title: "Vitalício",
                 description: "Estude no seu ritmo, pelo celular ou computador.",
+                image: "/images/Acesso — Vitalício.jpeg",
               },
-            ].map(({ icon: I, label, title, description }) => (
+            ].map(({ icon: I, label, title, description, image }) => (
               <div
                 key={title}
-                className="rounded-xl border border-border bg-card p-4 transition-colors hover:border-primary/40 sm:p-5"
+                className="overflow-hidden rounded-xl border border-border bg-card transition-colors hover:border-primary/40"
               >
+                <div className="flex aspect-[4/3] items-center justify-center bg-background p-3">
+                  <img
+                    src={image}
+                    alt={`${label} — ${title}`}
+                    className="h-full w-full object-contain"
+                    loading="lazy"
+                  />
+                </div>
+                <div className="p-4 sm:p-5">
                 <div className="flex items-center gap-3">
                   <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-primary/10 text-primary">
                     <I className="h-4 w-4" />
@@ -561,6 +576,7 @@ function Index() {
                 <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
                   {description}
                 </p>
+                </div>
               </div>
             ))}
           </div>
