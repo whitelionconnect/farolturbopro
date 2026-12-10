@@ -612,16 +612,6 @@ function Index() {
         className="scroll-mt-16 border-y border-border bg-secondary py-16 sm:py-24"
       >
         <div className="mx-auto max-w-4xl px-4">
-          <SectionTitle
-            eyebrow="Oferta especial Farol Turbo Pro"
-            title="Tudo o que você precisa para aprender restauração de faróis."
-          >
-            <p>
-              Um único acesso com treinamento completo, ebook e cinco bônus
-              para ajudar você a aprender, organizar seus custos e conquistar clientes.
-            </p>
-          </SectionTitle>
-
           <div className="mx-auto mt-12 max-w-3xl rounded-2xl border border-primary/50 bg-card p-7 shadow-glow sm:p-9">
             <div className="text-center">
               <span className="eyebrow">FAROL TURBO PRO | ACESSO COMPLETO</span>
