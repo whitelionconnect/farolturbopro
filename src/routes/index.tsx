@@ -308,46 +308,35 @@ function Index() {
       {/* CARROSSEL DE PRODUTOS */}
       <ProductPreview />
 
-      {/* PARA QUEM É */}
+      {/* VOCÊ SE IDENTIFICA? */}
       <section className="border-y border-border bg-secondary py-16 sm:py-24">
         <div className="mx-auto max-w-6xl px-4">
           <SectionTitle
-            eyebrow="Para quem é o Farol Turbo Pro?"
-            title="Uma habilidade prática para quem quer sair da intenção e começar a construir uma nova oportunidade de renda."
-          />
-          <div className="mt-12 grid gap-4 md:grid-cols-3">
+            eyebrow="Você se identifica?"
+            title="Quer aprender a restaurar faróis, mas não sabe por onde começar?"
+          >
+            <p>
+              Isso acontece porque aprender por vídeos soltos deixa o processo
+              sem sequência. Fica difícil saber qual material usar, quanto gastar
+              e como se preparar para atender o primeiro cliente.
+            </p>
+          </SectionTitle>
+
+          <ul className="mx-auto mt-10 max-w-3xl space-y-4">
             {[
-              {
-                icon: BookOpen,
-                title: "Quem está começando do zero",
-                description:
-                  "Nunca restaurou um farol? Aprenda desde os fundamentos, conheça os materiais e siga uma sequência organizada para desenvolver essa habilidade.",
-              },
-              {
-                icon: Wrench,
-                title: "Profissionais do setor automotivo",
-                description:
-                  "Já trabalha com estética, lavagem ou mecânica? Aprenda um novo serviço para ampliar seu portfólio e oferecer mais soluções aos seus clientes.",
-              },
-              {
-                icon: BadgeDollarSign,
-                title: "Quem busca uma renda extra",
-                description:
-                  "Quer aproveitar o tempo livre para desenvolver uma nova atividade? Aprenda a executar o serviço, calcular seus custos e divulgar seu trabalho.",
-              },
-            ].map(({ icon: I, title, description }) => (
-              <div
-                key={title}
-                className="rounded-xl border border-border bg-card p-6 transition-colors hover:border-primary/40"
-              >
-                <I className="h-8 w-8 text-primary" />
-                <h3 className="mt-4 font-bold">{title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                  {description}
-                </p>
-              </div>
+              "Conteúdo espalhado em várias fontes",
+              "Nenhuma sequência clara de aprendizado",
+              "Dúvidas sobre materiais, ferramentas e etapas",
+              "Pouco apoio para calcular custos e divulgar o serviço",
+            ].map((item) => (
+              <li key={item} className="flex items-start gap-3 rounded-xl border border-border bg-card p-4">
+                <span className="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-destructive/10 text-destructive font-bold">
+                  ×
+                </span>
+                <span className="font-medium">{item}</span>
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
       </section>
 
