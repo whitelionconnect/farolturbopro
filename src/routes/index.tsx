@@ -613,11 +613,6 @@ function Index() {
       >
         <div className="mx-auto max-w-4xl px-4">
           <div className="mx-auto mt-12 max-w-3xl rounded-2xl border border-primary/50 bg-card p-7 shadow-glow sm:p-9">
-            <img
-              src="/images/Mockup 3D Farol Turbo Pro.png"
-              alt="Farol Turbo Pro — Restauração que Lucra"
-              className="mb-7 h-auto w-full rounded-xl object-contain"
-            />
             <div className="text-center">
               <span className="eyebrow">FAROL TURBO PRO | ACESSO COMPLETO</span>
               <h3 className="mt-3 text-2xl font-extrabold uppercase sm:text-3xl">
@@ -627,6 +622,11 @@ function Index() {
                 Com seu primeiro serviço, você já pode faturar até <strong>5x o valor investido</strong> neste treinamento!
               </p>
             </div>
+            <img
+              src="/images/Mockup 3D Farol Turbo Pro.png"
+              alt="Farol Turbo Pro — Restauração que Lucra"
+              className="mt-7 h-auto w-full rounded-xl object-contain"
+            />
 
             <div className="mt-8">
               <p className="text-center font-bold">Você recebe:</p>
