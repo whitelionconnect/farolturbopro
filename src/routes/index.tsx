@@ -265,12 +265,8 @@ function Index() {
 
       {/* HERO */}
       <section className="relative overflow-hidden">
-        <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 lg:grid-cols-[1.05fr_1fr] lg:py-20">
+        <div className="mx-auto max-w-5xl px-4 py-14 lg:py-20">
           <div className="animate-rise">
-            <span className="eyebrow">
-              Aprenda restauração de faróis para oferecer esse serviço
-            </span>
-
             <h1 className="mt-5 text-3xl font-extrabold uppercase leading-[1.1] sm:text-5xl">
               Domine a restauração de faróis e transforme essa habilidade em
               uma{" "}
@@ -283,6 +279,24 @@ function Index() {
               e saiba como apresentar seu trabalho a potenciais clientes,
               mesmo começando do zero.
             </p>
+
+            <div className="relative mt-7 animate-rise [animation-delay:150ms]">
+              <div className="overflow-hidden rounded-2xl border border-border shadow-soft">
+                <img
+                  src="/hero-antes-depois.png"
+                  alt="Comparação de farol amarelado e farol restaurado"
+                  className="aspect-[4/3] w-full object-cover"
+                />
+              </div>
+
+              <span className="absolute left-4 top-4 rounded-md bg-destructive px-3 py-1 font-display text-xs font-bold">
+                ANTES
+              </span>
+
+              <span className="absolute right-4 top-4 rounded-md bg-success px-3 py-1 font-display text-xs font-bold text-primary-foreground">
+                DEPOIS
+              </span>
+            </div>
 
             <ul className="mt-6 space-y-3">
               {[
@@ -302,25 +316,6 @@ function Index() {
             <div className="mt-8 flex flex-col items-start gap-3">
               <Cta href={CHECKOUT_URL} className="w-full sm:w-auto" />
             </div>
-          </div>
-
-          <div className="relative animate-rise [animation-delay:150ms]">
-            <div className="overflow-hidden rounded-2xl border border-border shadow-soft">
-              <img
-                src="/hero-antes-depois.png"
-                alt="Comparação de farol amarelado e farol restaurado"
-                className="aspect-[4/3] w-full object-cover"
-              />
-            </div>
-
-            <span className="absolute left-4 top-4 rounded-md bg-destructive px-3 py-1 font-display text-xs font-bold">
-              ANTES
-            </span>
-
-            <span className="absolute right-4 top-4 rounded-md bg-success px-3 py-1 font-display text-xs font-bold text-primary-foreground">
-              DEPOIS
-            </span>
-
           </div>
         </div>
       </section>
