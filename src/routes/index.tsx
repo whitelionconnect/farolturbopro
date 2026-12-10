@@ -243,7 +243,7 @@ function Index() {
   return (
     <div className="min-h-screen bg-background text-foreground">
       {/* HEADER */}
-      <header className="sticky top-0 z-50 border-b border-primary/30 bg-primary text-primary-foreground shadow-soft">
+      <header className="sticky top-0 z-50 border-b border-success/30 bg-success text-primary-foreground shadow-soft">
         <div className="mx-auto flex min-h-16 max-w-6xl items-center justify-center px-4 py-3 text-center">
           <p className="font-display text-sm font-extrabold uppercase leading-snug tracking-wide sm:text-base">
             TREINAMENTO COMPLETO COM 22 VIDEO AULAS + 6 MATERIAIS EXCLUSIVOS PARA APLICAR
