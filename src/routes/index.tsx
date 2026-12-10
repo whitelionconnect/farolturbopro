@@ -244,8 +244,8 @@ function Index() {
     <div className="min-h-screen bg-background text-foreground">
       {/* HEADER */}
       <header className="sticky top-0 z-50 border-b border-success/30 bg-success text-primary-foreground shadow-soft">
-        <div className="mx-auto flex min-h-16 max-w-6xl items-center justify-center px-4 py-3 text-center">
-          <p className="font-display text-sm font-extrabold uppercase leading-snug tracking-wide sm:text-base">
+        <div className="mx-auto flex min-h-12 max-w-6xl items-center justify-center px-3 py-2 text-center sm:min-h-16 sm:px-4 sm:py-3">
+          <p className="font-display text-xs font-extrabold uppercase leading-tight tracking-wide sm:text-base">
             TREINAMENTO COMPLETO COM 22 VIDEO AULAS + 6 MATERIAIS EXCLUSIVOS PARA APLICAR
           </p>
         </div>
@@ -253,50 +253,50 @@ function Index() {
 
       {/* HERO */}
       <section className="relative overflow-hidden">
-        <div className="mx-auto max-w-5xl px-4 py-6 sm:py-14 lg:py-20">
+        <div className="mx-auto max-w-5xl px-4 py-3 sm:py-14 lg:py-20">
           <div className="animate-rise">
-            <h1 className="mt-0 text-center text-2xl font-extrabold uppercase leading-[1.1] sm:mt-5 sm:text-left sm:text-5xl">
+            <h1 className="mt-0 text-center text-xl font-extrabold uppercase leading-[1.05] sm:mt-5 sm:text-left sm:text-5xl">
               Domine a restauração de faróis e transforme essa habilidade em
               uma{" "}
               <span className="text-primary">oportunidade de renda!</span>
             </h1>
 
-            <p className="mt-5 text-center text-muted-foreground sm:text-lg">
+            <p className="mx-auto mt-2 max-w-4xl text-center text-sm leading-snug text-muted-foreground sm:mt-5 sm:text-lg sm:leading-normal">
               Aprenda a avaliar a lente e siga a sequência de lixamento,
               polimento e proteção UV. Depois, calcule o custo de cada serviço
               e saiba como apresentar seu trabalho a potenciais clientes,
               mesmo começando do zero.
             </p>
 
-            <div className="relative left-1/2 mt-5 w-screen max-w-none -translate-x-1/2 animate-rise [animation-delay:150ms] sm:static sm:mt-7 sm:w-full sm:translate-x-0">
+            <div className="relative left-1/2 mt-3 w-screen max-w-none -translate-x-1/2 animate-rise [animation-delay:150ms] sm:static sm:mt-7 sm:w-full sm:translate-x-0">
               <div className="overflow-hidden border-y border-border shadow-soft sm:rounded-2xl sm:border">
                 <img
                   src="/hero-antes-depois.png"
                   alt="Comparação de farol amarelado e farol restaurado"
-                  className="block h-auto w-full object-contain"
+                  className="block max-h-[20vh] h-auto w-full object-contain sm:max-h-none"
                 />
               </div>
 
             </div>
 
-            <ul className="mt-6 space-y-3">
+            <ul className="mt-3 space-y-1.5 text-sm sm:mt-6 sm:space-y-3 sm:text-base">
               {[
                 "Aprenda as etapas de restauração.",
                 "Conheça os materiais necessários.",
                 "Descubra como precificar e divulgar o serviço.",
               ].map((b) => (
                 <li key={b} className="flex items-center gap-3">
-                  <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-success/15 text-success">
-                    <Check className="h-4 w-4" />
+                  <span className="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-success/15 text-success sm:h-6 sm:w-6">
+                    <Check className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
                   </span>
                   {b}
                 </li>
               ))}
             </ul>
 
-            <div className="mt-4 flex flex-col items-start gap-3">
-              <Cta href="#product-preview" className="w-full sm:w-auto" />
-              <div className="flex w-full flex-wrap items-center justify-center gap-x-5 gap-y-2 text-center text-sm font-medium text-muted-foreground">
+            <div className="mt-3 flex flex-col items-center gap-2 sm:mt-4 sm:items-start sm:gap-3">
+              <Cta href="#product-preview" className="w-fit self-center px-5 py-3 text-sm sm:self-start sm:px-7 sm:py-4 sm:text-base" />
+              <div className="flex w-full flex-wrap items-center justify-center gap-x-4 gap-y-1 text-center text-xs font-medium text-muted-foreground sm:gap-x-5 sm:gap-y-2 sm:text-sm">
                 <span className="inline-flex items-center gap-2">🛡️ 7 dias de garantia</span>
                 <span className="inline-flex items-center gap-2">⚡ Acesso imediato</span>
               </div>
