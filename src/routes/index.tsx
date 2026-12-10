@@ -364,28 +364,37 @@ function Index() {
             </p>
 
             <div className="mt-7 grid gap-3 sm:grid-cols-2">
-              <div className="rounded-xl border border-border bg-card p-5 shadow-sm">
+              <div className="overflow-hidden rounded-xl border border-border bg-card shadow-sm">
+                <img src="/images/diagnostico-certo.png" alt="Avaliação das condições do farol automotivo" className="h-40 w-full object-cover" />
+                <div className="p-5">
                 <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 text-lg font-extrabold text-primary">01</div>
                 <h3 className="font-bold">Diagnóstico certo</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                   Aprenda a avaliar as condições do farol e identificar o procedimento adequado para cada situação.
                 </p>
+                </div>
               </div>
 
-              <div className="rounded-xl border border-border bg-card p-5 shadow-sm">
+              <div className="overflow-hidden rounded-xl border border-border bg-card shadow-sm">
+                <img src="/images/tecnica-lixamento.png" alt="Técnica de lixamento da lente do farol" className="h-40 w-full object-cover" />
+                <div className="p-5">
                 <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 text-lg font-extrabold text-primary">02</div>
                 <h3 className="font-bold">Técnica de lixamento</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                   Conheça o processo de lixamento e sua importância na preparação da superfície para a restauração.
                 </p>
+                </div>
               </div>
 
-              <div className="rounded-xl border border-border bg-card p-5 shadow-sm">
+              <div className="overflow-hidden rounded-xl border border-border bg-card shadow-sm">
+                <img src="/images/polimero.png" alt="Aplicação de polímero na restauração do farol" className="h-40 w-full object-cover" />
+                <div className="p-5">
                 <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 text-lg font-extrabold text-primary">03</div>
                 <h3 className="font-bold">Vaporização com polímero</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                   Aprenda sobre a aplicação do polímero e como ela participa da recuperação da transparência.
                 </p>
+                </div>
               </div>
 
               <div className="rounded-xl border border-border bg-card p-5 shadow-sm">
