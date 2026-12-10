@@ -397,12 +397,15 @@ function Index() {
                 </div>
               </div>
 
-              <div className="rounded-xl border border-border bg-card p-5 shadow-sm">
-                <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 text-lg font-extrabold text-primary">04</div>
-                <h3 className="font-bold">Acabamento profissional</h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                  Conheça os cuidados finais para buscar um resultado visual bem executado.
-                </p>
+              <div className="overflow-hidden rounded-xl border border-border bg-card shadow-sm">
+                <img src={polish} alt="Polimento de farol" className="h-40 w-full object-cover" />
+                <div className="p-5">
+                  <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 text-lg font-extrabold text-primary">04</div>
+                  <h3 className="font-bold">Acabamento profissional</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                    Conheça os cuidados finais para buscar um resultado visual bem executado.
+                  </p>
+                </div>
               </div>
             </div>
           </div>
@@ -609,13 +612,6 @@ function Index() {
               </div>
             ))}
 
-            <div className="relative overflow-hidden rounded-xl border border-border">
-              <img
-                src={polish}
-                alt="Polimento de farol"
-                className="h-full min-h-48 w-full object-cover"
-              />
-            </div>
           </div>
         </div>
       </section>
