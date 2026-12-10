@@ -624,8 +624,7 @@ function Index() {
                 Treinamento completo + materiais
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                Aprenda o processo de restauração e tenha materiais práticos
-                para aplicar o conhecimento e estruturar seus serviços.
+                Com seu primeiro serviço, você já pode faturar até <strong>5x o valor investido</strong> neste treinamento!
               </p>
             </div>
 
