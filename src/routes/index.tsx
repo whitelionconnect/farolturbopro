@@ -243,23 +243,11 @@ function Index() {
   return (
     <div className="min-h-screen bg-background text-foreground">
       {/* HEADER */}
-      <header className="sticky top-0 z-50 border-b border-border bg-background/85 backdrop-blur">
-        <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4">
-          <a
-            href="#"
-            className="truncate font-display text-lg font-extrabold tracking-tight sm:text-xl"
-          >
-            FAROL <span className="text-primary">TURBO PRO</span>
-          </a>
-
-          <a
-            href={CHECKOUT_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-cta shrink-0 px-4 py-2 text-xs sm:px-5 sm:text-sm"
-          >
-            QUERO APRENDER
-          </a>
+      <header className="sticky top-0 z-50 border-b border-primary/30 bg-primary text-primary-foreground shadow-soft">
+        <div className="mx-auto flex min-h-16 max-w-6xl items-center justify-center px-4 py-3 text-center">
+          <p className="font-display text-sm font-extrabold uppercase leading-snug tracking-wide sm:text-base">
+            TREINAMENTO COMPLETO COM 22 VIDEO AULAS + 6 MATERIAIS EXCLUSIVOS PARA APLICAR
+          </p>
         </div>
       </header>
 
