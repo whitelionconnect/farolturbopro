@@ -580,7 +580,7 @@ function Index() {
               <img
                 src="https://raw.githubusercontent.com/deazevedowork-cmyk/farol-turbo-pro/main/public/imagens/Mockup%20-%20Bo%CC%82nus%20WhatsApp%20que%20Vende.png"
                 alt="Mockup do bônus WhatsApp que Vende"
-                className="h-auto w-full rounded-xl object-contain"
+                className="h-56 w-full rounded-xl object-contain sm:h-64"
               />
               <h3 className="mt-5 text-xl font-bold">WhatsApp que Vende</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
@@ -591,7 +591,7 @@ function Index() {
               <img
                 src="https://raw.githubusercontent.com/deazevedowork-cmyk/farol-turbo-pro/main/public/imagens/Mockup%20-%20Kit%20Primeiros%2010%20Clientes.png"
                 alt="Mockup do Kit Primeiros 10 Clientes"
-                className="h-auto w-full rounded-xl object-contain"
+                className="h-56 w-full rounded-xl object-contain sm:h-64"
               />
               <h3 className="mt-5 text-xl font-bold">Kit Primeiros 10 Clientes</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
