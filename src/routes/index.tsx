@@ -277,13 +277,6 @@ function Index() {
                 />
               </div>
 
-              <span className="absolute left-4 top-4 rounded-md bg-destructive px-3 py-1 font-display text-xs font-bold">
-                ANTES
-              </span>
-
-              <span className="absolute right-4 top-4 rounded-md bg-success px-3 py-1 font-display text-xs font-bold text-primary-foreground">
-                DEPOIS
-              </span>
             </div>
 
             <ul className="mt-6 space-y-3">
