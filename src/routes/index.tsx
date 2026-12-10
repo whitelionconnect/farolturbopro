@@ -296,7 +296,7 @@ function Index() {
 
             <div className="mt-4 flex flex-col items-start gap-3">
               <Cta href="#product-preview" className="w-full sm:w-auto" />
-              <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm font-medium text-muted-foreground">
+              <div className="flex w-full flex-wrap items-center justify-center gap-x-5 gap-y-2 text-center text-sm font-medium text-muted-foreground">
                 <span className="inline-flex items-center gap-2">🛡️ 7 dias de garantia</span>
                 <span className="inline-flex items-center gap-2">⚡ Acesso imediato</span>
               </div>
