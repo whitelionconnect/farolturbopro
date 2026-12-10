@@ -606,6 +606,41 @@ function Index() {
         </div>
       </section>
 
+      {/* PARA COMEÇAR A DIVULGAR */}
+      <section className="border-t border-border bg-background py-16 sm:py-24">
+        <div className="mx-auto max-w-5xl px-4">
+          <div className="mx-auto max-w-2xl text-center">
+            <h2 className="font-display text-3xl font-extrabold sm:text-4xl">
+              Para começar a divulgar
+            </h2>
+          </div>
+          <div className="mt-10 grid gap-6 sm:grid-cols-2 sm:gap-8">
+            <div className="overflow-hidden rounded-2xl border border-border bg-card p-5 shadow-sm sm:p-6">
+              <img
+                src="https://raw.githubusercontent.com/deazevedowork-cmyk/farol-turbo-pro/main/public/imagens/Mockup%20-%20Bo%CC%82nus%20WhatsApp%20que%20Vende.png"
+                alt="Mockup do bônus WhatsApp que Vende"
+                className="h-auto w-full rounded-xl object-contain"
+              />
+              <h3 className="mt-5 text-xl font-bold">WhatsApp que Vende</h3>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                33 mensagens prontas para conversar com possíveis clientes.
+              </p>
+            </div>
+            <div className="overflow-hidden rounded-2xl border border-border bg-card p-5 shadow-sm sm:p-6">
+              <img
+                src="https://raw.githubusercontent.com/deazevedowork-cmyk/farol-turbo-pro/main/public/imagens/Mockup%20-%20Kit%20Primeiros%2010%20Clientes.png"
+                alt="Mockup do Kit Primeiros 10 Clientes"
+                className="h-auto w-full rounded-xl object-contain"
+              />
+              <h3 className="mt-5 text-xl font-bold">Kit Primeiros 10 Clientes</h3>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                Um roteiro de ações para buscar os primeiros atendimentos.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* OFERTA ÚNICA */}
       <section
         id="oferta"
