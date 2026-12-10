@@ -352,67 +352,48 @@ function Index() {
           </div>
 
           <div className="order-1 lg:order-2">
-            <span className="eyebrow">Farol Turbo Pro</span>
+            <span className="eyebrow">O treinamento</span>
 
             <h2 className="mt-3 text-2xl font-extrabold leading-tight sm:text-4xl">
-              O processo inteiro, em ordem
+              Cada etapa importa. Aprenda o processo completo.
             </h2>
 
             <p className="mt-4 max-w-xl text-muted-foreground">
-              Acesse a plataforma, siga as aulas na sequência e consulte o
-              <span className="font-semibold text-foreground"> checklist de 12 etapas</span>
-              {" "}enquanto você trabalha.
+              Conheça as etapas da restauração de faróis, da avaliação inicial
+              aos cuidados finais.
             </p>
 
             <div className="mt-7 grid gap-3 sm:grid-cols-2">
-              <div className="flex gap-3 rounded-xl border border-border bg-card p-4 shadow-sm">
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
-                  <Search className="h-5 w-5" />
-                </span>
-                <div>
-                  <p className="font-bold">01. Avaliar o farol</p>
-                  <p className="mt-1 text-sm text-muted-foreground">Entenda o que pode ser recuperado antes de começar.</p>
-                </div>
+              <div className="rounded-xl border border-border bg-card p-5 shadow-sm">
+                <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 text-lg font-extrabold text-primary">01</div>
+                <h3 className="font-bold">Diagnóstico certo</h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  Aprenda a avaliar as condições do farol e identificar o procedimento adequado para cada situação.
+                </p>
               </div>
 
-              <div className="flex gap-3 rounded-xl border border-border bg-card p-4 shadow-sm">
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
-                  <Wrench className="h-5 w-5" />
-                </span>
-                <div>
-                  <p className="font-bold">02. Lixar</p>
-                  <p className="mt-1 text-sm text-muted-foreground">Siga a sequência correta, sem pular etapas.</p>
-                </div>
+              <div className="rounded-xl border border-border bg-card p-5 shadow-sm">
+                <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 text-lg font-extrabold text-primary">02</div>
+                <h3 className="font-bold">Técnica de lixamento</h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  Conheça o processo de lixamento e sua importância na preparação da superfície para a restauração.
+                </p>
               </div>
 
-              <div className="flex gap-3 rounded-xl border border-border bg-card p-4 shadow-sm">
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
-                  <Sparkles className="h-5 w-5" />
-                </span>
-                <div>
-                  <p className="font-bold">03. Polir e vaporizar</p>
-                  <p className="mt-1 text-sm text-muted-foreground">Recupere a transparência da lente.</p>
-                </div>
+              <div className="rounded-xl border border-border bg-card p-5 shadow-sm">
+                <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 text-lg font-extrabold text-primary">03</div>
+                <h3 className="font-bold">Vaporização com polímero</h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  Aprenda sobre a aplicação do polímero e como ela participa da recuperação da transparência.
+                </p>
               </div>
 
-              <div className="flex gap-3 rounded-xl border border-border bg-card p-4 shadow-sm">
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
-                  <ShieldCheck className="h-5 w-5" />
-                </span>
-                <div>
-                  <p className="font-bold">04. Proteger contra UV</p>
-                  <p className="mt-1 text-sm text-muted-foreground">Ajude o resultado a durar mais.</p>
-                </div>
-              </div>
-
-              <div className="flex gap-3 rounded-xl border border-primary/30 bg-card p-4 shadow-sm sm:col-span-2">
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
-                  <BadgeDollarSign className="h-5 w-5" />
-                </span>
-                <div>
-                  <p className="font-bold">05. Calcular, precificar e divulgar</p>
-                  <p className="mt-1 text-sm text-muted-foreground">Use a planilha de custo por serviço e os materiais de prospecção.</p>
-                </div>
+              <div className="rounded-xl border border-border bg-card p-5 shadow-sm">
+                <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 text-lg font-extrabold text-primary">04</div>
+                <h3 className="font-bold">Acabamento profissional</h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  Conheça os cuidados finais para buscar um resultado visual bem executado.
+                </p>
               </div>
             </div>
           </div>
