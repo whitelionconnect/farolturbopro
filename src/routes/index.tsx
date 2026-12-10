@@ -294,8 +294,12 @@ function Index() {
               ))}
             </ul>
 
-            <div className="mt-8 flex flex-col items-start gap-3">
-              <Cta href={CHECKOUT_URL} className="w-full sm:w-auto" />
+            <div className="mt-4 flex flex-col items-start gap-3">
+              <Cta href="#product-preview" className="w-full sm:w-auto" />
+              <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm font-medium text-muted-foreground">
+                <span className="inline-flex items-center gap-2">🛡️ 7 dias de garantia</span>
+                <span className="inline-flex items-center gap-2">⚡ Acesso imediato</span>
+              </div>
             </div>
           </div>
         </div>
