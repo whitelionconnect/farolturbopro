@@ -272,8 +272,8 @@ function Index() {
             </span>
 
             <h1 className="mt-5 text-3xl font-extrabold uppercase leading-[1.1] sm:text-5xl">
-              Aprenda a restaurar faróis e descubra como transformar essa
-              habilidade em uma{" "}
+              Domine a restauração de faróis e transforme essa habilidade em
+              uma{" "}
               <span className="text-primary">oportunidade de renda!</span>
             </h1>
 
