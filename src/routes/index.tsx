@@ -600,7 +600,7 @@ function Index() {
               />
               <h3 className="mt-5 text-xl font-bold">WhatsApp que Vende</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                33 mensagens prontas para conversar com possíveis clientes.
+                33 mensagens prontas para vender todos os dias.
               </p>
             </div>
             <div className="overflow-hidden rounded-2xl border border-border bg-card p-5 shadow-sm sm:p-6">
