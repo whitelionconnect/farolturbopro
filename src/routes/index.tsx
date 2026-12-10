@@ -268,8 +268,8 @@ function Index() {
               mesmo começando do zero.
             </p>
 
-            <div className="relative mx-auto mt-5 w-full max-w-[340px] animate-rise [animation-delay:150ms] sm:mt-7 sm:max-w-none">
-              <div className="overflow-hidden rounded-2xl border border-border shadow-soft">
+            <div className="relative left-1/2 mt-5 w-screen max-w-none -translate-x-1/2 animate-rise [animation-delay:150ms] sm:static sm:mt-7 sm:w-full sm:translate-x-0">
+              <div className="overflow-hidden border-y border-border shadow-soft sm:rounded-2xl sm:border">
                 <img
                   src="/hero-antes-depois.png"
                   alt="Comparação de farol amarelado e farol restaurado"
