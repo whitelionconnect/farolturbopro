@@ -675,7 +675,7 @@ function Index() {
                   "BÔNUS 3 — WhatsApp que Vende: 33 mensagens prontas",
                   "BÔNUS 4 — Kit Primeiros 10 Clientes",
                   "BÔNUS 5 — Planilha de Prospecção de Clientes",
-                  "BÔNUS DE CONTINUIDADE — Kit Parceria Local (liberado no 8º dia)",
+                  "BÔNUS DE CONTINUIDADE — Kit Crescimento (liberado no 8º dia)",
                 ].map((item) => (
                   <li key={item} className="flex items-start gap-3 text-base sm:text-lg">
                     <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-success/15 text-success">
@@ -814,25 +814,25 @@ function Index() {
           >
             <p>
               Quem continua com o treinamento recebe, automaticamente no 8º
-              dia após a compra, o <strong>Kit Parceria Local</strong> — sem
+              dia após a compra, o <strong>Kit Crescimento</strong> — sem
               pagar nada a mais.
             </p>
           </SectionTitle>
           <div className="mt-10 rounded-2xl border border-primary/40 bg-card p-6 shadow-soft sm:p-8">
             <h3 className="text-lg font-extrabold uppercase">
-              Kit Parceria Local
+              Kit Crescimento
             </h3>
             <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-              O roteiro para fechar parcerias com oficinas, lava-rápidos e
-              lojas de seminovos e receber pedidos de restauração toda
-              semana, sem depender só de cliente final.
+              Para quem já fez o primeiro serviço e quer ir além: como se
+              posicionar no mercado, vender mais com parcerias locais e
+              divulgar com material pronto.
             </p>
             <ul className="mt-5 flex flex-col gap-3">
               {[
-                "Roteiro de abordagem presencial de 2 minutos",
-                "Mensagens de WhatsApp para abordar o parceiro",
-                "Como definir comissão e preço de parceiro sem sair no prejuízo",
-                "Checklist da primeira semana de parcerias",
+                "Como se posicionar como especialista e cobrar melhor",
+                "Roteiro para fechar parcerias com oficinas e lava-rápidos",
+                "Materiais de divulgação prontos: status, legendas e panfleto",
+                "Mensagens de indicação, follow-up e reativação de clientes",
               ].map((item) => (
                 <li key={item} className="flex items-start gap-3 text-base">
                   <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-success/15 text-success">
@@ -894,7 +894,7 @@ function Index() {
               <AccordionItem value="faq-1">
                 <AccordionTrigger className="text-primary hover:text-primary">O que exatamente eu recebo ao comprar?</AccordionTrigger>
                 <AccordionContent>
-                  Você recebe o treinamento completo com 22 videoaulas, o ebook Farol Turbo Pro e cinco bônus: Checklist de Restauração em 12 Etapas, Planilha de Custo por Serviço, WhatsApp que Vende (33 mensagens), Kit Primeiros 10 Clientes e Planilha de Prospecção de Clientes. No 8º dia após a compra, um bônus extra de continuidade (Kit Parceria Local) é liberado automaticamente na área de membros, sem custo adicional. No checkout podem ser oferecidos itens adicionais opcionais (como o Kit de Divulgação), que não são necessários para usar o treinamento.
+                  Você recebe o treinamento completo com 22 videoaulas, o ebook Farol Turbo Pro e cinco bônus: Checklist de Restauração em 12 Etapas, Planilha de Custo por Serviço, WhatsApp que Vende (33 mensagens), Kit Primeiros 10 Clientes e Planilha de Prospecção de Clientes. No 8º dia após a compra, um bônus extra de continuidade (Kit Crescimento) é liberado automaticamente na área de membros, sem custo adicional. No checkout podem ser oferecidos itens adicionais opcionais (como o Kit de Divulgação), que não são necessários para usar o treinamento.
                 </AccordionContent>
               </AccordionItem>
 
