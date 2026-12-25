@@ -114,8 +114,8 @@ function SectionTitle({
 }
 
 function Index() {
-  const [weeklyServices, setWeeklyServices] = useState(5);
-  const [servicePrice, setServicePrice] = useState(250);
+  const [weeklyServices, setWeeklyServices] = useState(2);
+  const [servicePrice, setServicePrice] = useState(150);
   const [serviceCost, setServiceCost] = useState(50);
 
   const monthlyRevenue = weeklyServices * 4 * servicePrice;
@@ -491,8 +491,10 @@ function Index() {
               <p className="mt-6 text-xs leading-relaxed text-muted-foreground">
                 Simulação ilustrativa considerando quatro semanas por mês.
                 Os valores não representam garantia de faturamento ou lucro.
-                Os resultados reais dependem da demanda, dos preços praticados,
-                dos materiais, impostos e demais despesas.
+                Começando do zero, o mais comum é fechar os primeiros serviços
+                aos poucos, conforme você pratica e divulga. Os resultados reais
+                dependem da demanda, dos preços praticados, dos materiais,
+                impostos e demais despesas.
               </p>
             </div>
           </div>
@@ -601,7 +603,7 @@ function Index() {
               />
               <h3 className="mt-5 text-xl font-bold">WhatsApp que Vende</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                33 mensagens prontas para vender todos os dias.
+                33 mensagens prontas para abordar clientes, responder dúvidas e fechar serviços pelo WhatsApp.
               </p>
               <p className="mt-3 text-sm font-extrabold uppercase tracking-wide text-success">
                 GRÁTIS HOJE
@@ -637,7 +639,7 @@ function Index() {
                 Treinamento completo + materiais
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                Com seu primeiro serviço, você já pode faturar até <strong className="text-success">5x o valor investido</strong> neste treinamento!
+                Um único serviço de restauração costuma custar mais do que o valor deste treinamento — ou seja, <strong className="text-success">o primeiro cliente já pode pagar seu investimento</strong>, dependendo do preço que você praticar na sua região.
               </p>
             </div>
             <img
@@ -654,6 +656,11 @@ function Index() {
               </p>
               <p className="mt-2 text-sm text-muted-foreground">
                 ou 4x de R$ 5,63
+              </p>
+              <p className="mx-auto mt-2 max-w-md text-xs leading-relaxed text-muted-foreground">
+                Pagamento único. A plataforma de pagamento pode adicionar uma
+                pequena taxa de serviço, exibida no resumo do checkout antes de
+                você confirmar.
               </p>
             </div>
 
@@ -733,21 +740,21 @@ function Index() {
                 n: "02",
                 title: "Receba seu acesso",
                 description:
-                  "Após a confirmação do pagamento, você receberá acesso aos arquivos pelo Google Drive. Na Oferta Completa, as 22 videoaulas ficam disponíveis pela área de membros da Cakto Members.",
+                  "Logo após a confirmação do pagamento, você recebe por e-mail as instruções de acesso. Confira também a caixa de spam/promoções.",
               },
               {
                 icon: Download,
                 n: "03",
-                title: "Acesse seus arquivos",
+                title: "Assista e baixe",
                 description:
-                  "Acesse os materiais digitais pelo Google Drive. Se você adquiriu a Oferta Completa, também poderá acessar as videoaulas pela Cakto Members.",
+                  "As 22 videoaulas ficam na área de membros (Cakto Members), para assistir pelo celular ou computador. Os arquivos (ebook, checklist e planilhas) ficam disponíveis para baixar no Google Drive.",
               },
               {
                 icon: Rocket,
                 n: "04",
                 title: "Comece a aplicar",
                 description:
-                  "Utilize os materiais e coloque seu conhecimento em prática!",
+                  "Siga o checklist de 12 etapas e use os bônus para buscar seus primeiros clientes.",
               },
             ].map(({ icon: I, n, title, description }) => (
               <div
@@ -786,12 +793,41 @@ function Index() {
               </h3>
 
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                A entrega é digital: os materiais em arquivo são disponibilizados pelo
-                Google Drive. Na Oferta Completa, as 22 videoaulas são acessadas
-                pela área de membros da Cakto Members. Não há envio de produtos
-                físicos.
+                A entrega é digital: videoaulas na área de membros e materiais
+                em arquivo no Google Drive. Não há envio de produtos físicos e
+                não acompanham ferramentas ou materiais de restauração — o
+                treinamento ensina quais itens você precisa e como organizar
+                seu investimento inicial.
               </p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ANTES DE COMPRAR, SAIBA */}
+      <section className="border-b border-border bg-background py-16 sm:py-24">
+        <div className="mx-auto max-w-4xl px-4">
+          <SectionTitle
+            eyebrow="Transparência total"
+            title="ANTES DE COMPRAR, SAIBA"
+          />
+          <div className="mt-10 grid gap-4 sm:grid-cols-2">
+            {[
+              "É um treinamento digital: você recebe aulas e materiais, não um kit físico.",
+              "Para praticar e atender, você vai precisar de materiais e ferramentas próprios — o treinamento lista o que é necessário e como começar com o kit mínimo.",
+              "O resultado depende de prática e divulgação: o material entrega o passo a passo e os roteiros, mas quem fecha os clientes é você.",
+              "Não inclui acompanhamento individual nem consultoria por WhatsApp. É estudo individual, no seu ritmo.",
+            ].map((text) => (
+              <div
+                key={text}
+                className="flex items-start gap-3 rounded-2xl border border-border bg-card p-5 shadow-soft"
+              >
+                <span className="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-primary/10 text-primary">
+                  <Check className="h-4 w-4" />
+                </span>
+                <p className="text-sm leading-relaxed text-muted-foreground">{text}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -809,51 +845,72 @@ function Index() {
           <div className="mt-10 rounded-2xl border border-border bg-card px-5 sm:px-7">
             <Accordion type="single" collapsible className="w-full">
               <AccordionItem value="faq-1">
-                <AccordionTrigger className="text-primary hover:text-primary">O FAROL TURBO PRO serve para qualquer carro?</AccordionTrigger>
+                <AccordionTrigger className="text-primary hover:text-primary">O que exatamente eu recebo ao comprar?</AccordionTrigger>
                 <AccordionContent>
-                  O treinamento apresenta técnicas de restauração de faróis automotivos. A aplicação e os resultados dependem do tipo de lente, dos materiais e do estado de conservação de cada farol.
+                  Você recebe o treinamento completo com 22 videoaulas, o ebook Farol Turbo Pro e cinco bônus: Checklist de Restauração em 12 Etapas, Planilha de Custo por Serviço, WhatsApp que Vende (33 mensagens), Kit Primeiros 10 Clientes e Planilha de Prospecção de Clientes. No checkout podem ser oferecidos itens adicionais opcionais (como o Kit de Divulgação), que não são necessários para usar o treinamento.
                 </AccordionContent>
               </AccordionItem>
 
               <AccordionItem value="faq-2">
-                <AccordionTrigger className="text-primary hover:text-primary">Preciso comprar ferramentas caras para começar?</AccordionTrigger>
+                <AccordionTrigger className="text-primary hover:text-primary">Como recebo o acesso depois da compra?</AccordionTrigger>
                 <AccordionContent>
-                  Não necessariamente. O material apresenta ferramentas, produtos e itens utilizados no processo, ajudando você a conhecer o que precisa antes de organizar seu investimento.
+                  Após a confirmação do pagamento, você recebe por e-mail as instruções de acesso. As 22 videoaulas ficam na área de membros (Cakto Members) e os arquivos (ebook, checklist e planilhas) ficam no Google Drive para baixar. Se não encontrar o e-mail, confira spam/promoções. Produto 100% digital, sem envio físico.
                 </AccordionContent>
               </AccordionItem>
 
               <AccordionItem value="faq-3">
-                <AccordionTrigger className="text-primary hover:text-primary">O que está incluído na oferta Farol Turbo Pro?</AccordionTrigger>
+                <AccordionTrigger className="text-primary hover:text-primary">O acesso é vitalício mesmo?</AccordionTrigger>
                 <AccordionContent>
-                  Você recebe o treinamento completo com 22 videoaulas, o ebook Farol Turbo Pro e cinco bônus: Checklist de Restauração em 12 Etapas, Planilha de Custo por Serviço, WhatsApp que Vende com 33 mensagens prontas, Kit Primeiros 10 Clientes e Planilha de Prospecção de Clientes. O Kit de Divulgação é uma oferta adicional opcional apresentada no checkout.
+                  Sim. Você paga uma única vez e pode assistir às aulas e baixar os materiais quando quiser, pelo celular ou computador, no seu ritmo.
                 </AccordionContent>
               </AccordionItem>
 
               <AccordionItem value="faq-4">
-                <AccordionTrigger className="text-primary hover:text-primary">Como recebo o produto depois da compra?</AccordionTrigger>
+                <AccordionTrigger className="text-primary hover:text-primary">Preciso comprar ferramentas e materiais? Quanto vou investir para começar?</AccordionTrigger>
                 <AccordionContent>
-                  Após a confirmação do pagamento, os arquivos digitais são disponibilizados pelo Google Drive. Na Oferta Completa, você também recebe acesso às 22 videoaulas pela área de membros da Cakto Members.
+                  Sim, para praticar e atender clientes você precisa dos materiais de restauração — eles não acompanham o treinamento. Nas aulas você conhece cada item do processo e aprende a montar o kit mínimo para começar, sem comprar tudo de uma vez. O investimento inicial varia conforme as marcas e a sua região: em geral, dá para começar com um kit básico de entrada em torno de R$ 100 e evoluir o kit com o dinheiro dos primeiros serviços.
                 </AccordionContent>
               </AccordionItem>
 
               <AccordionItem value="faq-5">
-                <AccordionTrigger className="text-primary hover:text-primary">O conteúdo é indicado para iniciantes?</AccordionTrigger>
+                <AccordionTrigger className="text-primary hover:text-primary">Serve para quem está começando do zero?</AccordionTrigger>
                 <AccordionContent>
-                  Sim. O material foi organizado para apresentar conhecimentos e etapas do processo de restauração de faróis, ajudando você a estudar e entender como colocar o conhecimento em prática.
+                  Sim. O conteúdo foi organizado do diagnóstico ao acabamento, com checklist e materiais de consulta para você acompanhar cada etapa. Como qualquer habilidade manual, o resultado melhora com prática — recomendamos treinar primeiro em um farol próprio ou de sucata antes de atender clientes.
                 </AccordionContent>
               </AccordionItem>
 
               <AccordionItem value="faq-6">
-                <AccordionTrigger className="text-primary hover:text-primary">O produto inclui suporte ou acompanhamento pelo WhatsApp?</AccordionTrigger>
+                <AccordionTrigger className="text-primary hover:text-primary">Serve para qualquer carro? E se eu só quiser restaurar o farol do meu carro?</AccordionTrigger>
                 <AccordionContent>
-                  Não. O FAROL TURBO PRO é um conjunto de materiais digitais para estudo individual. A compra não inclui consultoria, acompanhamento ou suporte individual pelo WhatsApp.
+                  As técnicas são de restauração de faróis automotivos e o resultado depende do tipo de lente, dos materiais e do estado de cada farol. Você pode usar o treinamento só para o seu carro, mas ele foi pensado principalmente para quem quer prestar o serviço e gerar renda com isso — por isso inclui planilhas de custo, mensagens de venda e roteiro de prospecção.
                 </AccordionContent>
               </AccordionItem>
 
               <AccordionItem value="faq-7">
+                <AccordionTrigger className="text-primary hover:text-primary">Em quanto tempo consigo meu primeiro cliente?</AccordionTrigger>
+                <AccordionContent>
+                  Não há prazo garantido. O treinamento entrega a técnica, o cálculo de custo/preço e os roteiros de abordagem, mas fechar clientes depende da sua prática, da divulgação e da demanda na sua região. Desconfie de qualquer promessa de renda automática: aqui você aprende uma habilidade e um caminho para oferecê-la.
+                </AccordionContent>
+              </AccordionItem>
+
+              <AccordionItem value="faq-8">
+                <AccordionTrigger className="text-primary hover:text-primary">O produto inclui suporte ou acompanhamento?</AccordionTrigger>
+                <AccordionContent>
+                  Não inclui consultoria nem acompanhamento individual por WhatsApp: é um material de estudo individual, com aulas e guias passo a passo. Para problemas de acesso (não recebeu o e-mail, não consegue entrar na área de membros), fale com a gente pelo e-mail deazevedowork@gmail.com que resolvemos.
+                </AccordionContent>
+              </AccordionItem>
+
+              <AccordionItem value="faq-9">
                 <AccordionTrigger className="text-primary hover:text-primary">Como funciona a garantia de 7 dias?</AccordionTrigger>
                 <AccordionContent>
-                  Você tem até 7 dias após a compra para avaliar o material. Caso não fique satisfeito, poderá solicitar o reembolso dentro desse prazo, conforme as condições e os procedimentos da plataforma de pagamento.
+                  Você tem 7 dias após a compra para avaliar o material. Se não ficar satisfeito, pode solicitar o reembolso dentro desse prazo pelos canais da plataforma de pagamento, sem burocracia.
+                </AccordionContent>
+              </AccordionItem>
+
+              <AccordionItem value="faq-10">
+                <AccordionTrigger className="text-primary hover:text-primary">Qual é o valor total que vou pagar?</AccordionTrigger>
+                <AccordionContent>
+                  O treinamento custa R$ 19,90 em pagamento único (Pix ou cartão). A plataforma de pagamento pode adicionar uma pequena taxa de serviço, exibida no resumo do checkout antes de você confirmar. Itens adicionais oferecidos no checkout são opcionais e só entram se você marcar.
                 </AccordionContent>
               </AccordionItem>
             </Accordion>
@@ -911,6 +968,13 @@ function Index() {
         <p className="mt-1">
           © {new Date().getFullYear()} Farol Turbo Pro. Todos os direitos
           reservados.
+        </p>
+
+        <p className="mt-1">
+          Suporte para problemas de acesso:{" "}
+          <a href="mailto:deazevedowork@gmail.com" className="text-primary underline">
+            deazevedowork@gmail.com
+          </a>
         </p>
 
         <div className="mt-3 flex flex-wrap items-center justify-center gap-4">
