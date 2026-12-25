@@ -675,6 +675,7 @@ function Index() {
                   "BÔNUS 3 — WhatsApp que Vende: 33 mensagens prontas",
                   "BÔNUS 4 — Kit Primeiros 10 Clientes",
                   "BÔNUS 5 — Planilha de Prospecção de Clientes",
+                  "BÔNUS DE CONTINUIDADE — Kit Parceria Local (liberado no 8º dia)",
                 ].map((item) => (
                   <li key={item} className="flex items-start gap-3 text-base sm:text-lg">
                     <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-success/15 text-success">
@@ -804,6 +805,52 @@ function Index() {
         </div>
       </section>
 
+      {/* BÔNUS DE CONTINUIDADE — DIA 8 */}
+      <section className="border-b border-border bg-secondary py-16 sm:py-24">
+        <div className="mx-auto max-w-4xl px-4">
+          <SectionTitle
+            eyebrow="Bônus de continuidade"
+            title="NO 8º DIA, UM BÔNUS EXTRA É LIBERADO PARA VOCÊ"
+          >
+            <p>
+              Quem continua com o treinamento recebe, automaticamente no 8º
+              dia após a compra, o <strong>Kit Parceria Local</strong> — sem
+              pagar nada a mais.
+            </p>
+          </SectionTitle>
+          <div className="mt-10 rounded-2xl border border-primary/40 bg-card p-6 shadow-soft sm:p-8">
+            <h3 className="text-lg font-extrabold uppercase">
+              Kit Parceria Local
+            </h3>
+            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+              O roteiro para fechar parcerias com oficinas, lava-rápidos e
+              lojas de seminovos e receber pedidos de restauração toda
+              semana, sem depender só de cliente final.
+            </p>
+            <ul className="mt-5 flex flex-col gap-3">
+              {[
+                "Roteiro de abordagem presencial de 2 minutos",
+                "Mensagens de WhatsApp para abordar o parceiro",
+                "Como definir comissão e preço de parceiro sem sair no prejuízo",
+                "Checklist da primeira semana de parcerias",
+              ].map((item) => (
+                <li key={item} className="flex items-start gap-3 text-base">
+                  <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-success/15 text-success">
+                    <Check className="h-3.5 w-3.5" />
+                  </span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-5 text-sm leading-relaxed text-muted-foreground">
+              O bônus é liberado na sua área de membros no 8º dia após a
+              compra. Todo o treinamento principal — as 22 videoaulas, o
+              ebook e os 5 bônus — você recebe imediatamente, sem espera.
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* ANTES DE COMPRAR, SAIBA */}
       <section className="border-b border-border bg-background py-16 sm:py-24">
         <div className="mx-auto max-w-4xl px-4">
@@ -847,7 +894,7 @@ function Index() {
               <AccordionItem value="faq-1">
                 <AccordionTrigger className="text-primary hover:text-primary">O que exatamente eu recebo ao comprar?</AccordionTrigger>
                 <AccordionContent>
-                  Você recebe o treinamento completo com 22 videoaulas, o ebook Farol Turbo Pro e cinco bônus: Checklist de Restauração em 12 Etapas, Planilha de Custo por Serviço, WhatsApp que Vende (33 mensagens), Kit Primeiros 10 Clientes e Planilha de Prospecção de Clientes. No checkout podem ser oferecidos itens adicionais opcionais (como o Kit de Divulgação), que não são necessários para usar o treinamento.
+                  Você recebe o treinamento completo com 22 videoaulas, o ebook Farol Turbo Pro e cinco bônus: Checklist de Restauração em 12 Etapas, Planilha de Custo por Serviço, WhatsApp que Vende (33 mensagens), Kit Primeiros 10 Clientes e Planilha de Prospecção de Clientes. No 8º dia após a compra, um bônus extra de continuidade (Kit Parceria Local) é liberado automaticamente na área de membros, sem custo adicional. No checkout podem ser oferecidos itens adicionais opcionais (como o Kit de Divulgação), que não são necessários para usar o treinamento.
                 </AccordionContent>
               </AccordionItem>
 
