@@ -675,6 +675,7 @@ function Index() {
                   "BÔNUS 3 — WhatsApp que Vende: 33 mensagens prontas",
                   "BÔNUS 4 — Kit Primeiros 10 Clientes",
                   "BÔNUS 5 — Planilha de Prospecção de Clientes",
+                  "BÔNUS 6 — Comunidade + Grupo Exclusivo no WhatsApp: dúvidas e network com outros alunos",
                   "BÔNUS DE CONTINUIDADE — Kit Crescimento (liberado no 8º dia)",
                 ].map((item) => (
                   <li key={item} className="flex items-start gap-3 text-base sm:text-lg">
@@ -845,8 +846,45 @@ function Index() {
             <p className="mt-5 text-sm leading-relaxed text-muted-foreground">
               O bônus é liberado na sua área de membros no 8º dia após a
               compra. Todo o treinamento principal — as 22 videoaulas, o
-              ebook e os 5 bônus — você recebe imediatamente, sem espera.
+              ebook e os bônus — você recebe imediatamente, sem espera.
             </p>
+          </div>
+        </div>
+      </section>
+
+
+      {/* COMUNIDADE WHATSAPP */}
+      <section className="border-b border-border bg-background py-16 sm:py-24">
+        <div className="mx-auto max-w-4xl px-4">
+          <SectionTitle
+            eyebrow="Bônus exclusivo para alunos"
+            title="VOCÊ NÃO VAI ESTUDAR SOZINHO"
+          >
+            <p>
+              Ao entrar no Farol Turbo Pro, você também ganha acesso à{" "}
+              <strong>comunidade e ao grupo exclusivo de alunos no WhatsApp</strong>{" "}
+              — só para quem comprou o treinamento.
+            </p>
+          </SectionTitle>
+          <div className="mt-10 rounded-2xl border border-primary/40 bg-card p-6 shadow-soft sm:p-8">
+            <h3 className="text-lg font-extrabold uppercase">
+              Comunidade + Grupo Exclusivo Farol Turbo Pro
+            </h3>
+            <ul className="mt-5 flex flex-col gap-3">
+              {[
+                "Grupo aberto para tirar dúvidas durante a prática e os primeiros serviços",
+                "Network com outros alunos: troque experiências, preços da sua região e resultados",
+                "Comunidade para avisos importantes, novidades e atualizações do treinamento",
+                "Acesso liberado logo após a compra — o link de entrada fica na sua área de membros",
+              ].map((item) => (
+                <li key={item} className="flex items-start gap-3 text-base">
+                  <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-success/15 text-success">
+                    <Check className="h-3.5 w-3.5" />
+                  </span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </section>
@@ -863,7 +901,7 @@ function Index() {
               "É um treinamento digital: você recebe aulas e materiais, não um kit físico.",
               "Para praticar e atender, você vai precisar de materiais e ferramentas próprios — o treinamento lista o que é necessário e como começar com o kit mínimo.",
               "O resultado depende de prática e divulgação: o material entrega o passo a passo e os roteiros, mas quem fecha os clientes é você.",
-              "Não inclui acompanhamento individual nem consultoria por WhatsApp. É estudo individual, no seu ritmo.",
+              "Você tem acesso à comunidade e ao grupo exclusivo de alunos no WhatsApp para dúvidas e network, mas não inclui acompanhamento individual nem consultoria particular.",
             ].map((text) => (
               <div
                 key={text}
@@ -894,7 +932,7 @@ function Index() {
               <AccordionItem value="faq-1">
                 <AccordionTrigger className="text-primary hover:text-primary">O que exatamente eu recebo ao comprar?</AccordionTrigger>
                 <AccordionContent>
-                  Você recebe o treinamento completo com 22 videoaulas, o ebook Farol Turbo Pro e cinco bônus: Checklist de Restauração em 12 Etapas, Planilha de Custo por Serviço, WhatsApp que Vende (33 mensagens), Kit Primeiros 10 Clientes e Planilha de Prospecção de Clientes. No 8º dia após a compra, um bônus extra de continuidade (Kit Crescimento) é liberado automaticamente na área de membros, sem custo adicional. No checkout podem ser oferecidos itens adicionais opcionais (como o Kit de Divulgação), que não são necessários para usar o treinamento.
+                  Você recebe o treinamento completo com 22 videoaulas, o ebook Farol Turbo Pro e cinco bônus: Checklist de Restauração em 12 Etapas, Planilha de Custo por Serviço, WhatsApp que Vende (33 mensagens), Kit Primeiros 10 Clientes, Planilha de Prospecção de Clientes e acesso à comunidade + grupo exclusivo de alunos no WhatsApp, para dúvidas e network (o link de entrada fica na área de membros). No 8º dia após a compra, um bônus extra de continuidade (Kit Crescimento) é liberado automaticamente na área de membros, sem custo adicional. No checkout podem ser oferecidos itens adicionais opcionais (como o Kit de Divulgação), que não são necessários para usar o treinamento.
                 </AccordionContent>
               </AccordionItem>
 
@@ -943,7 +981,7 @@ function Index() {
               <AccordionItem value="faq-8">
                 <AccordionTrigger className="text-primary hover:text-primary">O produto inclui suporte ou acompanhamento?</AccordionTrigger>
                 <AccordionContent>
-                  Não inclui consultoria nem acompanhamento individual por WhatsApp: é um material de estudo individual, com aulas e guias passo a passo. Para problemas de acesso (não recebeu o e-mail, não consegue entrar na área de membros), fale com a gente pelo e-mail deazevedowork@gmail.com que resolvemos.
+                  Inclui acesso à comunidade e ao grupo exclusivo de alunos no WhatsApp, para tirar dúvidas, trocar experiências e fazer network com quem também está restaurando faróis — o link de entrada fica na área de membros, só para alunos. Não inclui consultoria nem acompanhamento individual particular. Para problemas de acesso (não recebeu o e-mail, não consegue entrar na área de membros), fale com a gente pelo e-mail deazevedowork@gmail.com que resolvemos.
                 </AccordionContent>
               </AccordionItem>
 
