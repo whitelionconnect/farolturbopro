@@ -1020,7 +1020,7 @@ function Index() {
           </h2>
 
           <p className="mt-4 text-muted-foreground">
-            Treinamento com 22 videoaulas, ebook e cinco bônus por apenas R$ 19,90.
+            Treinamento com 22 videoaulas, ebook, bônus e comunidade exclusiva de alunos por apenas R$ 19,90.
           </p>
 
           <div className="mx-auto mt-8 flex max-w-xl items-center gap-3 rounded-2xl border border-primary/40 bg-card/80 p-5 text-left">
